@@ -1,0 +1,26 @@
+AI_LOG.txt
+Week 10 – Enemy AI (Skeleton)
+
+Used Grok (xAI) as a learning assistant.
+
+Questions I asked:
+
+1. Helped me finish the basic FSM structure for SkeletonAI 
+   (Patrol, Chase, Attack, ReturnToPatrol). 
+   I already had the empty methods, asked to fill the logic in a simple/student style.
+
+2. Fixed Animator error: "Parameter type 'Speed' does not match"
+   Explained that the parameter type in Animator Controller was wrong.
+
+3. Fixed error: "The name 'damage' does not exist in the current context"
+   Forgot to declare the damage variable and PlayerHealth reference.
+
+4. Fixed warning: "Parameter 'Hit' does not exist"
+   SkeletonHealth was trying to play a Hit animation that doesn't exist. 
+   Just commented the SetTrigger("Hit") line.
+
+5. Asked why the skeleton is not dealing damage to the player.
+   Main reason: Animation Event was missing on the attack animation.
+   Also checked distance check and null references.
+
+I wrote most of the code myself. AI mostly helped with debugging, explaining errors, and filling small missing parts. Did not use any AI agent that writes code directly into the project.
